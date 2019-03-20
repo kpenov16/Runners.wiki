@@ -11,4 +11,6 @@ Register ny bruger
 Login som bruger
 Opret en ny løbe begivenhed
 Søge på løbe begivenheder 
-Deltag i en løbe begivenhed
+Deltag i en løbe begivenhed   
+
+![alt text](pics/test.JPG "test")
