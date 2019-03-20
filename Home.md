@@ -13,4 +13,4 @@ Opret en ny løbe begivenhed
 Søge på løbe begivenheder 
 Deltag i en løbe begivenhed   
 
-![alt text](pics/test.png "test")
+![alt text](https://github.com/kpenov16/Runners/wiki/pics/test.png "test")
