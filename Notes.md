@@ -12,6 +12,7 @@ https://dawa.aws.dk/adresser?vejnavn=R%C3%B8dkildevej&husnr=46&struktur=mini
 
 ### Spring DI Patterns
 https://dzone.com/articles/spring-di-patterns-the-good-the-bad-and-the-ugly
+https://www.logicbig.com/tutorials/spring-framework/spring-core/types-of-dependency-injection.html
 
 ### Mock unit test
 https://javacodehouse.com/blog/mockito-tutorial/
