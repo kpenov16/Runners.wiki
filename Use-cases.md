@@ -43,4 +43,7 @@ User chooses:
 * User cancel the run
 * User notifies participants
 
+## UC9: Update run
+User updates one or more of run fields
+
 
