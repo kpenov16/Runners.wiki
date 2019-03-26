@@ -27,3 +27,10 @@ All run field is updated with new values
 ### US9.2: Achieve run on update
 Accept criteria:
 Run achieved on each update
+
+## UC10: 
+
+### US10.1: Archive on an expired run 
+Accept criteria: expired runs are archived
+
+
