@@ -1,4 +1,4 @@
-## UC1: Create basic run
+## UC1: Create a basic run
 
 User enters: 
 * run title
@@ -8,7 +8,7 @@ User enters:
 * run duration
 * run description
 
-## UC2: Create extended run
+## UC2: Create an extended run
 User enters:
 * maximum number of participants
 * minimum number of participants
@@ -25,7 +25,7 @@ User enter:
 User enters:
 * Maximum radius around the current location  
 
-## UC6: Search run by user defined address radius 
+## UC6: Search run by user-defined address radius 
 User inserts:
 * The address 
 * Maximum radius
@@ -38,3 +38,9 @@ User chooses:
 * number of participants
 * closest runs
 * creator rating
+
+## UC8: Cancel run
+* User cancel the run
+* User notifies participants
+
+
