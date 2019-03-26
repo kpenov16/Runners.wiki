@@ -10,3 +10,10 @@ Accept criteria
 * Each participant of the run receives an email with information about a canceled run
 Information - run title, creator, location, time and when it was canceled  
 
+### US8.2: User cancel run 3 times in the row
+Accept criteria:
+User misses rights to create a run event. 
+
+### US8.3: User does not meet up to his arranged run 2 times
+Accept criteria:
+User misses rights to create a run event. 
