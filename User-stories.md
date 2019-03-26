@@ -17,3 +17,13 @@ User misses rights to create a run event.
 ### US8.3: User does not meet up to his arranged run 2 times
 Accept criteria:
 User misses rights to create a run event. 
+
+## UC9: Update run
+
+### US9.1: Update run
+Accept criteria:
+All run field is updated with new values
+
+### US9.2: Achieve run on update
+Accept criteria:
+Run achieved on each update
