@@ -14,13 +14,27 @@ User enters:
 * minimum number of participants
 
 ## UC3: Search runs by city
-* 
-
-## UC4: Search runs by creator
-
-## UC5: Search run by user current location
 User enters:
-* Maximum radius around current location
+* City name
 
+## UC4: Search runs by the creator
+User enter:
+* Creator a username
 
+## UC5: Search run by current location radius 
+User enters:
+* Maximum radius around the current location  
 
+## UC6: Search run by user defined address radius 
+User inserts:
+* The address 
+* Maximum radius
+
+## UC6: Limit number of searched runs
+User chooses:
+* Limit values between 10, 50, 100 and no limit
+
+## UC7: Sort runs by
+* number of participants
+* closest runs
+* creator rating
