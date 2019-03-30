@@ -31,7 +31,8 @@ Accept criteria:
 - It won't be possible for an already registered runner to register for the same run again.
 - An unregistered runner can register for more than one run at anytime if the limit is not reached even if the runs are at the same time.  
 *** 
-It won't be possible for me to create a run without me participating (What about if I want to be only an organizator and not participant will not that be possible? Yes if you register as an Organizator, you can organize a run and not participating in it. If you like you can join the run organized by you after you created it by registering as a runner) *** 
+It won't be possible for me to create a run without me participating (What about if I want to be only an organizator and not participant will not that be possible? Yes if you register as an Organizator, you can organize a run and not participating in it. If you like you can join the run organized by you after you created it by registering as a runner).
+*** 
 
 ## UC: Create run with minimum participants 
 
