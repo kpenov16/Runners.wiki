@@ -1,13 +1,16 @@
 ## UC: Create user
-### US: As a guest of the website I would like to register as a Runner so that I can create my own runs and join others runs.  
+### US: As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
 Accept criteria:
-- When I create a new user I will type my user name and password to be registered if the user name is not already taken I would get a confirmation message otherwise I will get a message telling me that the user name is taken and I need to choose another one.
-
+- I can type user name and password in a registration form, after I confirm the registration if the user name is NOT already taken I would get a confirmation message. 
+- I can type user name and password in a registration form, after I confirm the registration if the user name is already taken I would get a message telling me that the user name is taken and I need to choose another one. 
+- At anytime before confirming the registration I can cancel it, this will not create a user even if a valid user name and password are typed in the registration form.
+ 
 ## UC: Login as a user
-### US: As a registered user of the website I would like to loggin as a Runner so that I can create my own runs and join others runs.  
+### US: As a registered user of the website I would like to loggin as a registered user so that I can create my own runs and join others runs.  
 Accept criteria:
-- After a sucessfull registration I will be able to type my user name and password and I will be able to see that I am logged in. 
+- When I as a registered user type my user name and password correctly and confirm the loggin form, I will log in and be able to see that I am logged in. 
 - If I did not typed correct user name or password I will get a message telling me that, and will not be able to log in until I provide the correct user name and password.
+- At anytime before confirming the login form I can cancel it, this will not log me in and my user name and password won't be saved.
 
 ## UC1: Create a basic run
 User inserts: 
