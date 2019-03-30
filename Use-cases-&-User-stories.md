@@ -1,3 +1,14 @@
+## UC: Create user
+### US: As a guest of the website I would like to register as a Runner so that I can create my own runs and join others runs.  
+Accept criteria:
+- When I create a new user I will type my user name and password to be registered if the user name is not already taken I would get a confirmation message otherwise I will get a message telling me that the user name is taken and I need to choose another one.
+
+## UC: Login as a user
+### US: As a registered user of the website I would like to loggin as a Runner so that I can create my own runs and join others runs.  
+Accept criteria:
+- After a sucessfull registration I will be able to type my user name and password and I will be able to see that I am logged in. 
+- If I did not typed correct user name or password I will get a message telling me that, and will not be able to log in until I provide the correct user name and password.
+
 ## UC1: Create a basic run
 User inserts: 
 * run title
@@ -17,11 +28,11 @@ User inserts:
 * minimum number of participants
 
 (Kaloyan, priority: high or low ?) (Dictionary: A runner is a registered user. A guest is a non-registered user. )
-## UC: Create run with maximum number of participants
-### As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
+## UC: Create run 
+### US: As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
 Accept criteria: 
 - During run creation I should be able to choose if I will define the maximum number of participants or not.
-- If the maximum number of participants option is no chosen, there won't be limit on the maximum number, and this should be by default.   
+- If the maximum number of participants option is no chosen, there won't be limit on the maximum number, and this should be by default, in this case I will be automatically added as a participant.   
 - When I choose the maximum number of participants to be 1, there won't be other participants than me alone.
 - It won't be possible for me to create a run without me participating.   
 - I won't be able to choose negative number or 0 number of participants. 
@@ -34,7 +45,17 @@ Accept criteria:
 It won't be possible for me to create a run without me participating (What about if I want to be only an organizator and not participant will not that be possible? Yes if you register as an Organizator, you can organize a run and not participating in it. If you like you can join the run organized by you after you created it by registering as a runner).
 *** 
 
-## UC: Create run with minimum participants 
+(Kaloyan, priority: high or low ?) (Dictionary: A runner is a registered user. A guest is a non-registered user. )
+## UC: Create run 
+### US: As a runner I would like to be able to define the minimum number of participants so that the run will be executed only if the minimum number of participants are in place. 
+Accept criteria: 
+- During run creation I should be able to choose if I will define the minimum number of participants or not.
+- If the minimum number of participants option is no chosen, there won't be limit on the minimum number, and this should be by default, in this case I will be automatically added as a participant. If I am not already added in other ways. There shouldn't be possible to be added more than once.    
+- When I choose the minimum number of participants to be 1, there won't be other participants than me alone. If I shoose this option I should get a message teling me that I am the only participant.
+- If I choose the minimum number of participants to be higher than the prviously chosen maximum number of participants, then I should get a message teling me that I need to choose the minimum number of participants to be lower than the maximum number of participants. I shouldn't be able to create the run without having this criteria in place.     
+- It won't be possible for me to create a run without me participating.   
+- I won't be able to choose negative or 0 minimum number of participants. 
+- When I choose any positive number, say 2, as the minimum number of participants, there is going to be set a limit of minimum 2 participants for this particular run to become active otherwize it will be on standby.
 
 ## UC3: Search runs by city
 User inserts:
