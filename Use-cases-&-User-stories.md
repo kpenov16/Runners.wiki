@@ -16,6 +16,23 @@ User inserts:
 * maximum number of participants
 * minimum number of participants
 
+(Kaloyan, priority: high or low ?) (Dictionary: A runner is a registered user. A guest is a non-registered user. )
+## UC: Create run with maximum participants
+### As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
+Accept criteria: 
+- During run creation I should be able to choose if I will define the maximum number of participants or not.
+- If the maximum number of participants option is no chosen, there won't be limit on the maximum number, and this should be by default.   
+- When I choose the maximum number of participants to be 0, there won't be other participants than me alone.  
+- When I choose any positive number, say 5, as the maximum number of participants during the run creation, there is going to be set a limit of 5 participants for this particular run.
+- I won't be able to choose negative number. 
+- When I create a run I will automatically be registed as a participant during the run creation and not counted in the maximum number of participants, thus defining max participants as 5 will mean me plus 5 more, 6 in total. 
+- If the maximum number of participants, say 5, is NOT reached, an unregistered runner can register for the run.
+- If the maximum number of participants, say 5, is reached, an unregistered runner will NOT be able to register for that run.
+- It won't be possible for an already registered runner to register for the same run again.
+- An unregistered runner can register for more than one run at anytime if the limit is not reached even if the runs are at the same time.  
+ 
+## UC: Create run with minimum participants 
+
 ## UC3: Search runs by city
 User inserts:
 * City name
