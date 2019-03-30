@@ -54,7 +54,7 @@ It won't be possible for me to create a run without me participating (What about
 Accept criteria: 
 - During run creation I should be able to choose if I will define the minimum number of participants or not.
 - If the minimum number of participants option is no chosen, there won't be limit on the minimum number, and this should be by default, in this case I will be automatically added as a participant. If I am not already added in other ways. There shouldn't be possible to be added more than once.    
-- When I choose the minimum number of participants to be 1, there won't be other participants than me alone. If I shoose this option I should get a message teling me that I am the only participant. **(Could be a mistake. Armandas)**
+- When I choose the minimum number of participants to be 1, there won't be other participants than me alone. If I shoose this option I should get a message teling me that I am the only participant. **(Could be a mistake here. Armandas)**
 - If I choose the minimum number of participants to be higher than the prviously chosen maximum number of participants, then I should get a message teling me that I need to choose the minimum number of participants to be lower than the maximum number of participants. I shouldn't be able to create the run without having this criteria in place.     
 - It won't be possible for me to create a run without me participating.   
 - I won't be able to choose negative or 0 minimum number of participants. 
