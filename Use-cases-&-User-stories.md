@@ -30,7 +30,7 @@ User inserts:
 * maximum number of participants
 * minimum number of participants
 
-(Kaloyan, priority: high or low ?) (Dictionary: A runner is a registered user. A guest is a non-registered user. )
+(Kaloyan, priority: high or low ?) (Dictionary: A runner [Runner](https://github.com/kpenov16/Runners/wiki/Glossary) is a registered user. A guest is a non-registered user. )
 ## UC: Create run 
 ### US: As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
 Accept criteria: 
