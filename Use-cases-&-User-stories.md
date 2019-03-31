@@ -6,26 +6,26 @@ Accept criteria:
 - At anytime before confirming the registration I can cancel it, this will not create a user even if a valid user name and password are typed in the registration form.
  
 ## UC: Login as a user
-### US: As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.  
+### US: As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.(priority: high)  
 Accept criteria:
 - When I as a registered user type my user name and password correctly and confirm the loggin form, I will log in and be able to see that I am logged in. 
 - If I did not typed correct user name or password I will get a message telling me that, and will not be able to log in until I provide the correct user name and password.
 - At anytime before confirming the login form I can cancel it, this will not log me in and my user name and password won't be saved.
 
 ## UC: Create a run
-### US: As a registered user I would like to create a run.
+### US: As a registered user I would like to create a run.(priority: high)
 Accept criteria:
-- I will be able to enter a title text not more than 30 characters. 
+- I will be able to enter a title text not more than 30 characters.(not mandatory) 
 - If I choose no to enter a title the tile will be gaenerated automatically of my user name and city for exampe title: "Lady_runner, Copenhagen". 
-- I will be able to enter longitude and latitude as a decimal pont numbers for the run starting point. 
-- I will be able to enter the run date within 7 days from the current date as a text in the format "dd/mm/yyyy", I should get an error message teling me what is wrong if I type incorrect information as described here. 
-- I will be able to enter start time from the current time today and anytime for the days after today, as a text in the format "hh:mm"(00:00-23:59), I should get an error message teling me what is wrong if I type incorrect information as described here. 
-- I will be able enter the approximate distance that I am planning to run within 1 and 100 km as a number for example "12" km. I shouldn't be able to enter negative or 0 distance or bigger than 100 number. If I do not enter anything the distance won't be defined.  
-- I will be able to enter the approximate running time within 1 and 24*60 minutes as a number for example "75" min (1 hour and 15 min). I shouldn't be able to enter negative or 0 duration or bigger than 24*60 number. If I do not enter anything the duration won't be defined.    
-- I will be able to see my speed if I defined both distance and duration (Example: distance 10 km, duration 60 min, speed 6:00 min/km) otherwise I will be able to define it as a non-negative number for example: "mm:ss" min/km.   
-- I will be able to give a description to the run as a text with maximum number of 225 charectes. I shouldn't be able to enter more than the limit of 225 chrecters for the description. If I do not enter anything the description won't be defined.     
+- I will be able to enter longitude and latitude as a decimal pont numbers for the run starting point. (mandatory)  
+- I will be able to enter the run date within 7 days from the current date as a text in the format "dd/mm/yyyy", I should get an error message teling me what is wrong if I type incorrect information as described here.(mandatory) 
+- I will be able to enter start time from the current time today and anytime for the days after today, as a text in the format "hh:mm"(00:00-23:59), I should get an error message teling me what is wrong if I type incorrect information as described here.(mandatory) 
+- I will be able enter the approximate distance that I am planning to run within 1 and 100 km as a number for example "12" km. I shouldn't be able to enter negative or 0 distance or bigger than 100 number. If I do not enter anything the distance won't be defined.(not mandatory)  
+- I will be able to enter the approximate duration within 1 and 24*60 minutes as a number for example "75" min (1 hour and 15 min). I shouldn't be able to enter negative or 0 duration or bigger than 24*60 number. If I do not enter anything the duration won't be defined.(not mandatory)    
+- I will be able to see my speed if I defined both distance and duration (Example: distance 10 km, duration 60 min, speed 6:00 min/km) otherwise I will be able to define it as a non-negative number for example: "mm:ss" min/km. (not mandatory)   
+- I will be able to give a description to the run as a text with maximum number of 225 charectes. I shouldn't be able to enter more than the limit of 225 chrecters for the description. If I do not enter anything the description won't be defined.(not mandatory)     
 
-### US1.1: User attempts to create a run without mandatory fields
+### US: User attempts to create a run without mandatory fields
 * User get a message which fields needs to be populated
 * Run is not created
 
