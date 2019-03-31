@@ -22,6 +22,7 @@ Accept criteria:
 - I will be able to enter start time from the current time today and anytime for the days after today, as a text in the format "hh:mm"(00:00-23:59), I should get an error message teling me what is wrong if I type incorrect information as described here. 
 - I will be able enter the approximate distance that I am planning to run within 1 and 100 km as a number for example "12" km. I shouldn't be able to enter negative or 0 distance or bigger than 100 number. If I do not enter anything the distance won't be defined.  
 - I will be able to enter the approximate running time within 1 and 24*60 minutes as a number for example "75" min (1 hour and 15 min). I shouldn't be able to enter negative or 0 duration or bigger than 24*60 number. If I do not enter anything the duration won't be defined.    
+- I will be able to see my speed if I defined both distance and duration (Example: distance 10 km, duration 60 min, speed 6:00 min/km) otherwise I will be able to define it as a non-negative number for example: "mm:ss" min/km.   
 - I will be able to give a description to the run as a text with maximum number of 225 charectes. I shouldn't be able to enter more than the limit of 225 chrecters for the description. If I do not enter anything the description won't be defined.     
 
 ### US1.1: User attempts to create a run without mandatory fields
