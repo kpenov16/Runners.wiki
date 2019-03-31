@@ -17,13 +17,16 @@ Accept criteria:
 Accept criteria:
 - I will be able to enter a title text not more than 30 characters.(not mandatory) 
 - If I choose no to enter a title the tile will be gaenerated automatically of my user name and city for exampe title: "Lady_runner, Copenhagen". 
-- I will be able to enter longitude and latitude as a decimal pont numbers for the run starting point. (mandatory)  
-- I will be able to enter the run date within 7 days from the current date as a text in the format "dd/mm/yyyy", I should get an error message teling me what is wrong if I type incorrect information as described here.(mandatory) 
-- I will be able to enter start time from the current time today and anytime for the days after today, as a text in the format "hh:mm"(00:00-23:59), I should get an error message teling me what is wrong if I type incorrect information as described here.(mandatory) 
+- I **must** enter the longitude and latitude as a decimal pont numbers for the run starting point. (mandatory)  
+- I **must** enter the run date within 7 days from the current date as a text in the format "dd/mm/yyyy", I should get an error message teling me what is wrong if I type incorrect information as described here.(mandatory) 
+- I **must** enter start time from the current time today and anytime for the days after today, as a text in the format "hh:mm"(00:00-23:59), I should get an error message teling me what is wrong if I type incorrect information as described here.(mandatory) 
 - I will be able enter the approximate distance that I am planning to run within 1 and 100 km as a number for example "12" km. I shouldn't be able to enter negative or 0 distance or bigger than 100 number. If I do not enter anything the distance won't be defined.(not mandatory)  
 - I will be able to enter the approximate duration within 1 and 24*60 minutes as a number for example "75" min (1 hour and 15 min). I shouldn't be able to enter negative or 0 duration or bigger than 24*60 number. If I do not enter anything the duration won't be defined.(not mandatory)    
 - I will be able to see my speed if I defined both distance and duration (Example: distance 10 km, duration 60 min, speed 6:00 min/km) otherwise I will be able to define it as a non-negative number for example: "mm:ss" min/km. (not mandatory)   
 - I will be able to give a description to the run as a text with maximum number of 225 charectes. I shouldn't be able to enter more than the limit of 225 chrecters for the description. If I do not enter anything the description won't be defined.(not mandatory)     
+- I will be prompted with information about missing mandatory fields if not all mandatory fields are filled-out and I won't be able to create the run untill they are filled-out correctly. 
+- I will be able to cancel the run creation at any time which will not create the run and will bring me back to my main page.
+- If all the mandatory fields and possibally optional fields are filled-out correctly I will be able to create a run by clicking on a create button after that the run will be created and searchable by others.        
 
 ### US: User attempts to create a run without mandatory fields
 * User get a message which fields needs to be populated
