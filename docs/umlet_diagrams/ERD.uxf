@@ -1,21 +1,23 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<diagram program="umlet" version="14.3.0">
-  <zoom_level>10</zoom_level>
+<diagram program="umlet" version="14.2">
+  <zoom_level>11</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>590</x>
-      <y>120</y>
-      <w>120</w>
-      <h>180</h>
+      <x>440</x>
+      <y>297</y>
+      <w>132</w>
+      <h>220</h>
     </coordinates>
     <panel_attributes>run
 -
-PK: id
+id
 -
+location_id : FK
+user_id : FK
 title
-location
-date
+//location
+start_time
 distance
 duration
 speed_range
@@ -27,99 +29,72 @@ status
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>980</x>
-      <y>120</y>
-      <w>120</w>
-      <h>180</h>
+      <x>869</x>
+      <y>297</y>
+      <w>242</w>
+      <h>198</h>
     </coordinates>
     <panel_attributes>user
 -
-PK: id
--
+id
 user_name
 email
-home_city
+--
+password
+
+
 </panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>700</x>
-      <y>160</y>
-      <w>300</w>
-      <h>50</h>
+      <x>561</x>
+      <y>341</y>
+      <w>330</w>
+      <h>55</h>
     </coordinates>
     <panel_attributes>m1= 0..*
 m2= 1
 arranged by &gt;
-&lt; can organise</panel_attributes>
+&lt; created by</panel_attributes>
     <additional_attributes>10.0;20.0;280.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>700</x>
-      <y>240</y>
-      <w>300</w>
-      <h>50</h>
+      <x>561</x>
+      <y>429</y>
+      <w>330</w>
+      <h>55</h>
     </coordinates>
     <panel_attributes>m1= 0..*
 m2= 1..*
 is attended by  &gt;
-&lt; going to</panel_attributes>
+&lt; attending </panel_attributes>
     <additional_attributes>10.0;20.0;280.0;20.0</additional_attributes>
   </element>
   <element>
-    <id>UMLNote</id>
-    <coordinates>
-      <x>910</x>
-      <y>340</y>
-      <w>170</w>
-      <h>110</h>
-    </coordinates>
-    <panel_attributes>Run can not exist 
-without paticipants, 
-because the first 
-patricipant is the 
-organiser of the current 
-event.  
-
-bg=yellow</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>940</x>
-      <y>270</y>
-      <w>70</w>
-      <h>90</h>
-    </coordinates>
-    <panel_attributes>lt=.</panel_attributes>
-    <additional_attributes>50.0;70.0;10.0;10.0</additional_attributes>
-  </element>
-  <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>350</x>
-      <y>150</y>
-      <w>120</w>
-      <h>50</h>
+      <x>176</x>
+      <y>330</y>
+      <w>132</w>
+      <h>55</h>
     </coordinates>
     <panel_attributes>speed_range
 -
-PK: interval: text
+interval: text
 </panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>460</x>
-      <y>160</y>
-      <w>150</w>
-      <h>50</h>
+      <x>297</x>
+      <y>341</y>
+      <w>165</w>
+      <h>55</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= *
@@ -130,24 +105,24 @@ used by &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>350</x>
-      <y>250</y>
-      <w>120</w>
-      <h>50</h>
+      <x>176</x>
+      <y>440</y>
+      <w>132</w>
+      <h>55</h>
     </coordinates>
     <panel_attributes>status
 -
-PK: value: text
+value: text
 </panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>460</x>
-      <y>260</y>
-      <w>150</w>
-      <h>50</h>
+      <x>297</x>
+      <y>451</y>
+      <w>165</w>
+      <h>55</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= *
@@ -158,15 +133,15 @@ used by &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>590</x>
-      <y>400</y>
-      <w>120</w>
-      <h>200</h>
+      <x>440</x>
+      <y>682</y>
+      <w>132</w>
+      <h>220</h>
     </coordinates>
     <panel_attributes>run_archive
 -
-PK: timestamp
-PK: FK: id
+timestamp
+run_id
 -
 title
 location
@@ -182,15 +157,240 @@ status
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>650</x>
-      <y>290</y>
-      <w>150</w>
-      <h>130</h>
+      <x>506</x>
+      <y>506</y>
+      <w>165</w>
+      <h>198</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
 changed on date &gt;
 &lt; archive of</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;160.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>682</x>
+      <y>55</y>
+      <w>176</w>
+      <h>176</h>
+    </coordinates>
+    <panel_attributes>location
+--
+id
+--
+street_name
+street_number
+zip_code
+city
+country
+spatial_point
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>847</x>
+      <y>55</y>
+      <w>264</w>
+      <h>264</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 1..*
+belongs to &gt;
+&lt; current location</panel_attributes>
+    <additional_attributes>110.0;220.0;110.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1144</x>
+      <y>143</y>
+      <w>198</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>location_user
+--
+location_id
+user_id
+timestamp</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>957</x>
+      <y>143</y>
+      <w>209</w>
+      <h>33</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>170.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1133</x>
+      <y>297</y>
+      <w>341</w>
+      <h>77</h>
+    </coordinates>
+    <panel_attributes>A user can be on different locations 
+when it uses our app, and we save them.
+Users last location is its current one.
+A location has a unique id thus 
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>495</x>
+      <y>55</y>
+      <w>209</w>
+      <h>264</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 1
+starts at &gt;
+&lt; belongs to</panel_attributes>
+    <additional_attributes>10.0;220.0;10.0;10.0;170.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>165</x>
+      <y>110</y>
+      <w>308</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>Shall we put location in the run or 
+shall we keep it in the location table?
+Each location has a unique id even 
+if it is the same location. Is this correct?</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>693</x>
+      <y>495</y>
+      <w>121</w>
+      <h>77</h>
+    </coordinates>
+    <panel_attributes>run_participant
+--
+run_id
+user_id</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>759</x>
+      <y>440</y>
+      <w>33</w>
+      <h>77</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>880</x>
+      <y>781</y>
+      <w>220</w>
+      <h>77</h>
+    </coordinates>
+    <panel_attributes>team
+--
+id
+--
+title
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1078</x>
+      <y>484</y>
+      <w>88</w>
+      <h>319</h>
+    </coordinates>
+    <panel_attributes>m1= 1..*
+m2= 0..*
+joins a &gt;
+&lt; has a </panel_attributes>
+    <additional_attributes>10.0;270.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1078</x>
+      <y>605</y>
+      <w>143</w>
+      <h>33</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>110.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1199</x>
+      <y>605</y>
+      <w>198</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>team_member
+--
+team_id
+user_id
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>880</x>
+      <y>484</y>
+      <w>165</w>
+      <h>319</h>
+    </coordinates>
+    <panel_attributes>m1= 0..*
+m2= 1..*
+administrate &gt;
+&lt; administrated by  </panel_attributes>
+    <additional_attributes>10.0;270.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>814</x>
+      <y>660</y>
+      <w>99</w>
+      <h>33</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>70.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>693</x>
+      <y>638</y>
+      <w>132</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>team_admin
+--
+team_id
+user_id
+</panel_attributes>
+    <additional_attributes/>
   </element>
 </diagram>
