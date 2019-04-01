@@ -1,4 +1,31 @@
 # Table Of Contents
+- [UC: Create user](#uc--create-user)
+  * [US: As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)](#us--as-a-guest-of-the-website-i-would-like-to-register-as-a-user-so-that-i-can-create-my-own-runs-and-join-others-runs-priority--high-)
+- [UC: Login as a user](#uc--login-as-a-user)
+  * [US: As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.(priority: high)](#us--as-a-registered-user-of-the-website-i-would-like-to-loggin-so-that-i-can-create-my-own-runs-and-join-others-runs-priority--high-)
+- [UC: Create a run](#uc--create-a-run)
+  * [US: As a registered user I would like to create a run.(priority: high)](#us--as-a-registered-user-i-would-like-to-create-a-run-priority--high-)
+  * [US: User attempts to create a run without mandatory fields](#us--user-attempts-to-create-a-run-without-mandatory-fields)
+  * [US: As a runner I would like to be able to limit the number of participants so that we are not too many people running.](#us--as-a-runner-i-would-like-to-be-able-to-limit-the-number-of-participants-so-that-we-are-not-too-many-people-running)
+  * [US: As a runner I would like to be able to define the minimum number of participants so that the run will be executed only if the minimum number of participants are in place.](#us--as-a-runner-i-would-like-to-be-able-to-define-the-minimum-number-of-participants-so-that-the-run-will-be-executed-only-if-the-minimum-number-of-participants-are-in-place)
+- [UC: Search run/runs](#uc--search-run-runs)
+  * [US: Search runs by city](#us--search-runs-by-city)
+  * [US: Search runs by the creator](#us--search-runs-by-the-creator)
+  * [US: Search run by current location radius](#us--search-run-by-current-location-radius)
+  * [US: Search run by user-defined address radius](#us--search-run-by-user-defined-address-radius)
+  * [US: Limit number of searched runs](#us--limit-number-of-searched-runs)
+- [UC: Sort runs](#uc--sort-runs)
+- [UC: Cancel run](#uc--cancel-run)
+  * [US: User cancel run one hour before run starts](#us--user-cancel-run-one-hour-before-run-starts)
+  * [US: User cancel run 3 times in the row](#us--user-cancel-run-3-times-in-the-row)
+  * [US: User does not meet up to his arranged run 2 times](#us--user-does-not-meet-up-to-his-arranged-run-2-times)
+- [UC: Update run](#uc--update-run)
+  * [US: Update run](#us--update-run)
+  * [US: Achieve run on update](#us--achieve-run-on-update)
+- [UC: Show mine previously created runs](#uc--show-mine-previously-created-runs)
+  * [US: Archive on an expired run](#us--archive-on-an-expired-run)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## UC: Create user
 ### US: As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
