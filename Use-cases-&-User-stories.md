@@ -19,13 +19,14 @@
   * [US: User cancel run one hour before run starts](#us--user-cancel-run-one-hour-before-run-starts)
   * [US: User cancel run 3 times in the row](#us--user-cancel-run-3-times-in-the-row)
   * [US: User does not meet up to his arranged run 2 times](#us--user-does-not-meet-up-to-his-arranged-run-2-times)
-- [UC: Update run](#uc--update-run)
+- [UC Update run](#uc-update-run)
   * [US: Update run](#us--update-run)
   * [US: Achieve run on update](#us--achieve-run-on-update)
 - [UC: Show mine previously created runs](#uc--show-mine-previously-created-runs)
   * [US: Archive on an expired run](#us--archive-on-an-expired-run)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 ## UC: Create user
 ### US: As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
