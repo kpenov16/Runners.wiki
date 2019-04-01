@@ -1,6 +1,6 @@
 # Table Of Contents
 - [UC. Create user](#uc-create-user)
-  * [US. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)](#us-as-a-guest-of-the-website-i-would-like-to-register-as-a-user-so-that-i-can-create-my-own-runs-and-join-others-runs-priority--high-)
+  * [US. priority HIGH. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs](#us-priority-high-as-a-guest-of-the-website-i-would-like-to-register-as-a-user-so-that-i-can-create-my-own-runs-and-join-others-runs)
 - [UC. Login as a user](#uc-login-as-a-user)
   * [US[High] As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.](#us-high--as-a-registered-user-of-the-website-i-would-like-to-loggin-so-that-i-can-create-my-own-runs-and-join-others-runs)
 - [UC. Create a run](#uc-create-a-run)
@@ -26,6 +26,7 @@
   * [US. Archive on an expired run](#us-archive-on-an-expired-run)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 ## UC. Create user
 ### US. priority HIGH. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs
