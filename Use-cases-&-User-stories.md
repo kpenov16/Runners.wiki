@@ -35,7 +35,7 @@ Accept criteria:
 - At anytime before confirming the registration I can cancel it, this will not create a user even if a valid user name and password are typed in the registration form.
  
 ## UC. Login as a user
-### US. As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.(priority. high)  
+### US[High] As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.
 Accept criteria:
 - When I as a registered user type my user name and password correctly and confirm the loggin form, I will log in and be able to see that I am logged in. 
 - If I did not typed correct user name or password I will get a message telling me that, and will not be able to log in until I provide the correct user name and password.
