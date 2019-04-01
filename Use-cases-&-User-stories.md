@@ -36,14 +36,14 @@ Accept criteria:
 - At anytime before confirming the registration I can cancel it, this will not create a user even if a valid user name and password are typed in the registration form.
  
 ## UC. Login as a user
-### US[High] As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.
+### US. priority HIGH. As a registered user of the website I would like to loggin so that I can create my own runs and join others runs
 Accept criteria:
 - When I as a registered user type my user name and password correctly and confirm the loggin form, I will log in and be able to see that I am logged in. 
 - If I did not typed correct user name or password I will get a message telling me that, and will not be able to log in until I provide the correct user name and password.
 - At anytime before confirming the login form I can cancel it, this will not log me in and my user name and password won't be saved.
 
 ## UC. Create a run
-### US. As a registered user I would like to create a run.(priority. high)
+### US. priority HIGH. As a registered user I would like to create a run
 Accept criteria:
 - I will be able to enter a title text not more than 30 characters.(not mandatory) 
 - If I choose no to enter a title the tile will be gaenerated automatically of my user name and city for exampe title: "Lady_runner, Copenhagen". 
