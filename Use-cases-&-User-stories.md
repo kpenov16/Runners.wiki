@@ -28,7 +28,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## UC. Create user
-### US. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
+### US. priority HIGH. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs
 Accept criteria:
 - I can type user name and password in a registration form, after I confirm the registration if the user name is NOT already taken I would get a confirmation message. 
 - I can type user name and password in a registration form, after I confirm the registration if the user name is already taken I would get a message telling me that the user name is taken and I need to choose another one. 
