@@ -38,7 +38,7 @@ User inserts:
 * minimum number of participants
 
 (Kaloyan, priority: high or low ?) (Dictionary: A runner [Runner](https://github.com/kpenov16/Runners/wiki/Glossary) is a registered user. A guest is a non-registered user. )
-## UC: Create run 
+
 ### US: As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
 Accept criteria: 
 - During run creation I should be able to choose whether to define the maximum number of participants or not.
@@ -56,7 +56,7 @@ It won't be possible for me to create a run without me participating (What about
 *** 
 
 (Kaloyan, priority: high or low ?) (Dictionary: A runner is a registered user. A guest is a non-registered user. )
-## UC: Create run 
+
 ### US: As a runner I would like to be able to define the minimum number of participants so that the run will be executed only if the minimum number of participants are in place. 
 Accept criteria: 
 - During run creation I should be able to choose if I will define the minimum number of participants or not.
