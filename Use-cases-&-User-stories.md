@@ -1,8 +1,8 @@
 # Table Of Contents
 - [UC. Create user](#uc-create-user)
-  * [US.High. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs](#ushigh-as-a-guest-of-the-website-i-would-like-to-register-as-a-user-so-that-i-can-create-my-own-runs-and-join-others-runs)
+  * [US. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)](#us-as-a-guest-of-the-website-i-would-like-to-register-as-a-user-so-that-i-can-create-my-own-runs-and-join-others-runs-priority--high-)
 - [UC. Login as a user](#uc-login-as-a-user)
-  * [US. As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.(priority. high)](#us-as-a-registered-user-of-the-website-i-would-like-to-loggin-so-that-i-can-create-my-own-runs-and-join-others-runs-priority-high-)
+  * [US[High] As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.](#us-high--as-a-registered-user-of-the-website-i-would-like-to-loggin-so-that-i-can-create-my-own-runs-and-join-others-runs)
 - [UC. Create a run](#uc-create-a-run)
   * [US. As a registered user I would like to create a run.(priority. high)](#us-as-a-registered-user-i-would-like-to-create-a-run-priority-high-)
   * [US. User attempts to create a run without mandatory fields](#us-user-attempts-to-create-a-run-without-mandatory-fields)
