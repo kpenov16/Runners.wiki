@@ -28,22 +28,22 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-## UC: Create user
-### US: As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
+## UC. Create user
+### US. As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
 Accept criteria:
 - I can type user name and password in a registration form, after I confirm the registration if the user name is NOT already taken I would get a confirmation message. 
 - I can type user name and password in a registration form, after I confirm the registration if the user name is already taken I would get a message telling me that the user name is taken and I need to choose another one. 
 - At anytime before confirming the registration I can cancel it, this will not create a user even if a valid user name and password are typed in the registration form.
  
-## UC: Login as a user
-### US: As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.(priority: high)  
+## UC. Login as a user
+### US. As a registered user of the website I would like to loggin so that I can create my own runs and join others runs.(priority: high)  
 Accept criteria:
 - When I as a registered user type my user name and password correctly and confirm the loggin form, I will log in and be able to see that I am logged in. 
 - If I did not typed correct user name or password I will get a message telling me that, and will not be able to log in until I provide the correct user name and password.
 - At anytime before confirming the login form I can cancel it, this will not log me in and my user name and password won't be saved.
 
-## UC: Create a run
-### US: As a registered user I would like to create a run.(priority: high)
+## UC. Create a run
+### US. As a registered user I would like to create a run.(priority: high)
 Accept criteria:
 - I will be able to enter a title text not more than 30 characters.(not mandatory) 
 - If I choose no to enter a title the tile will be gaenerated automatically of my user name and city for exampe title: "Lady_runner, Copenhagen". 
@@ -58,11 +58,11 @@ Accept criteria:
 - I will be able to cancel the run creation at any time which will not create the run and will bring me back to my main page.
 - If all the mandatory fields and possibally optional fields are filled-out correctly I will be able to create a run by clicking on a create button after that the run will be created and searchable by others.        
 
-### US: User attempts to create a run without mandatory fields
+### US. User attempts to create a run without mandatory fields
 * User get a message which fields needs to be populated
 * Run is not created
 
-### US: As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
+### US. As a runner I would like to be able to limit the number of participants so that we are not too many people running. 
 Accept criteria: 
 - During run creation I should be able to choose whether to define the maximum number of participants or not.
 - If the maximum number of participants option is not chosen, there won't be a limit on the maximum number, and this should be default, in wich case I will be automatically added as a participant.   
@@ -78,9 +78,7 @@ Accept criteria:
 It won't be possible for me to create a run without me participating (What about if I want to be only an organizator and not participant will not that be possible? Yes if you register as an Organizer, you can organize a run and not participate in it. If you like you can join the run organized by you after you created it by registering as a runner).
 *** 
 
-(Kaloyan, priority: high or low ?) (Dictionary: A runner is a registered user. A guest is a non-registered user. )
-
-### US: As a runner I would like to be able to define the minimum number of participants so that the run will be executed only if the minimum number of participants are in place. 
+### US. As a runner I would like to be able to define the minimum number of participants so that the run will be executed only if the minimum number of participants are in place. 
 Accept criteria: 
 - During run creation I should be able to choose if I will define the minimum number of participants or not.
 - If the minimum number of participants option is no chosen, there won't be limit on the minimum number, and this should be by default, in this case I will be automatically added as a participant. If I am not already added in other ways. There shouldn't be possible to be added more than once.    
@@ -89,65 +87,65 @@ Accept criteria:
 - I won't be able to choose negative or 0 minimum number of participants. 
 - When I choose any positive number, say 2, as the minimum number of participants, there is going to be set a limit of minimum 2 participants for this particular run to become active otherwize it will be on standby.
 
-## UC: Search run/runs
+## UC. Search run/runs
 
-### US: Search runs by city
+### US. Search runs by city
 User inserts:
 * City name
 
-### US: Search runs by the creator
+### US. Search runs by the creator
 User insert:
 * Creator a username
 
-### US: Search run by current location radius 
+### US. Search run by current location radius 
 User enters:
 * Maximum radius around the current location  
 
-### US: Search run by user-defined address radius 
+### US. Search run by user-defined address radius 
 User inserts:
 * The address 
 * Maximum radius
 
-### US: Limit number of searched runs
+### US. Limit number of searched runs
 User chooses:
 * Limit values between 10, 50, 100 and no limit
 
-## UC: Sort runs
+## UC. Sort runs
 * number of participants
 * closest runs
 * creator rating
 
-## UC: Cancel run
+## UC. Cancel run
 * User cancel the run
 * User notifies participants
 
-### US: User cancel run one hour before run starts
+### US. User cancel run one hour before run starts
 Accept criteria
 * Each participant of the run receives an email with information about a canceled run
 * Information - run title, creator, location, time and when it was canceled  
 
-### US: User cancel run 3 times in the row
+### US. User cancel run 3 times in the row
 Accept criteria:
 * User misses rights to create a run event. 
 
-### US: User does not meet up to his arranged run 2 times
+### US. User does not meet up to his arranged run 2 times
 Accept criteria:
 * User misses rights to create a run event. 
 
-## UC: Update run
+## UC. Update run
 User updates one or more of run fields
 
-### US: Update run
+### US. Update run
 Accept criteria:
 * All run field is updated with new values
 
-### US: Achieve run on update
+### US. Achieve run on update
 Accept criteria:
 * Run achieved on each update
 
 
-## UC: Show mine previously created runs
-### US: Archive on an expired run 
+## UC. Show mine previously created runs
+### US. Archive on an expired run 
 * Accept criteria: expired runs are archived
 
 
