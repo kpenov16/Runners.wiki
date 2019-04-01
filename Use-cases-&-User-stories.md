@@ -1,3 +1,5 @@
+# Table Of Contents
+
 ## UC: Create user
 ### US: As a guest of the website I would like to register as a user so that I can create my own runs and join others runs.(priority: high)  
 Accept criteria:
