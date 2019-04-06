@@ -24,7 +24,7 @@ https://javacodehouse.com/blog/mockito-tutorial/
 ### test RunRequest as json
 ```json
 {
-	"run":{
+	"route":{
 		"id":"5c5bb-a6ds-41b7-a127-80a4557db67c",
 		"title":"Run three",
 		"location":"Stockholm",
