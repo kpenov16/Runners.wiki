@@ -152,8 +152,9 @@ Accept criteria:
 ## UC. Track run
 ### US. As a user, I would like to know my split time when I pass the waypoint on the route.
 **Accept criteria:** 
-- I can see at all the time waypoints on the route I competed.
-- I can see at all the time split time between waypoints.
+- Before I start the run, I will able to see all the waypoints I have to complete
+- When I start the run, I will be able to see at all the time waypoints on the route I competed.
+- When I pass a waypoint on the route, I will be to see at all split times between waypoints I have completed.
 
 
 
