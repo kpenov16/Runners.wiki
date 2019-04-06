@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>9</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>612</x>
+      <y>288</y>
+      <w>198</w>
+      <h>432</h>
+    </coordinates>
+    <panel_attributes>user
+-
+id
+user_name
+email
+--
+password
+
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>450</x>
+      <y>324</y>
+      <w>180</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>m1= 0..*
+m2= 1
+arranged by &gt;
+&lt; created by</panel_attributes>
+    <additional_attributes>10.0;20.0;180.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>432</x>
+      <y>648</y>
+      <w>198</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>m1= 0..*
+m2= 0..*
+is attended by  &gt;
+&lt; attending </panel_attributes>
+    <additional_attributes>10.0;20.0;200.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>351</x>
+      <y>153</y>
+      <w>108</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>status
+-
+value: text
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>396</x>
+      <y>189</y>
+      <w>81</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= *
+used by &gt;
+&lt; has</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>648</x>
+      <y>126</y>
+      <w>117</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>location
+--
+timestamp
+user_id: FK 
+--
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>432</x>
+      <y>45</y>
+      <w>252</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>bg=yellow
+A user can be on different locations 
+when it uses our app, and we save them.
+Users last location is its current one.</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>621</x>
+      <y>954</y>
+      <w>180</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>team
+--
+id
+--
+title
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>783</x>
+      <y>711</y>
+      <w>81</w>
+      <h>261</h>
+    </coordinates>
+    <panel_attributes>m1= 1..*
+m2= 0..*
+joins a &gt;
+&lt; has a </panel_attributes>
+    <additional_attributes>10.0;270.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>756</x>
+      <y>783</y>
+      <w>54</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>10.0;10.0;40.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>666</x>
+      <y>756</y>
+      <w>99</w>
+      <h>54</h>
+    </coordinates>
+    <panel_attributes>team_member
+--
+team_id
+user_id
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>621</x>
+      <y>711</y>
+      <w>135</w>
+      <h>261</h>
+    </coordinates>
+    <panel_attributes>m1= 0..*
+m2= 1..*
+administrate &gt;
+&lt; administrated by  </panel_attributes>
+    <additional_attributes>10.0;270.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>558</x>
+      <y>873</y>
+      <w>90</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>80.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>477</x>
+      <y>864</y>
+      <w>90</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>team_admin
+--
+team_id
+user_id
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>684</x>
+      <y>189</y>
+      <w>108</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 1..*
+belongs to &gt;
+&lt; has been in</panel_attributes>
+    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>558</x>
+      <y>99</y>
+      <w>108</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>10.0;10.0;100.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>99</x>
+      <y>288</y>
+      <w>81</w>
+      <h>81</h>
+    </coordinates>
+    <panel_attributes>waypoint
+--
+id
+index
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>171</x>
+      <y>288</y>
+      <w>198</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 2..*
+belongs to &gt;
+&lt; contains</panel_attributes>
+    <additional_attributes>200.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>81</x>
+      <y>648</y>
+      <w>126</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>checkpoint
+--
+id
+waypoint_id
+index
+spatial_point
+visited_timestamp</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>198</x>
+      <y>648</y>
+      <w>162</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 2..*
+belongs to &gt;
+&lt; contains</panel_attributes>
+    <additional_attributes>160.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>288</x>
+      <y>270</y>
+      <w>27</w>
+      <h>54</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>243</x>
+      <y>216</y>
+      <w>99</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>waypoint_route
+--
+waypoint_id
+route_id</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>342</x>
+      <y>657</y>
+      <w>99</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>run
+--
+id
+route_id: PK FK 
+user_id: PK FK</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>387</x>
+      <y>513</y>
+      <w>45</w>
+      <h>162</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 1..*
+&lt; 
+&gt; </panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;160.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>351</x>
+      <y>288</y>
+      <w>108</w>
+      <h>234</h>
+    </coordinates>
+    <panel_attributes>route
+-
+id
+-
+location_id : FK
+user_id : FK
+title
+//location
+start_time
+distance
+duration
+speed
+description
+spatial_point
+status: FK 
+max_participants
+min_participants
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>252</x>
+      <y>576</y>
+      <w>99</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>checkpoint_run
+--
+checkpoint_id
+run_id</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>297</x>
+      <y>630</y>
+      <w>27</w>
+      <h>54</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>117</x>
+      <y>360</y>
+      <w>45</w>
+      <h>306</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;320.0</additional_attributes>
+  </element>
+</diagram>

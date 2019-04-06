@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>170</x>
+      <y>80</y>
+      <w>230</w>
+      <h>140</h>
+    </coordinates>
+    <panel_attributes>RunRepository
+--
+--
++getCommingRuns(Date endDate, int maxRuns):List&lt;Run&gt;
++getClosestRuns(Point location, int maxDistance):List&lt;Run&gt;
++getNumberOfParticipants(int runId):int 
++getRunsByNumberOfParticipants(int min, int max):List&lt;Runs&gt;
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
