@@ -294,13 +294,14 @@ belongs to &gt;
       <x>448</x>
       <y>544</y>
       <w>88</w>
-      <h>64</h>
+      <h>72</h>
     </coordinates>
     <panel_attributes>run
 --
-id
-route_id: PK FK 
-user_id: PK FK</panel_attributes>
+id: PK
+--
+route_id: FK 
+user_id: FK</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
@@ -378,13 +379,13 @@ timestamp: PK
     <id>Relation</id>
     <coordinates>
       <x>480</x>
-      <y>600</y>
+      <y>608</y>
       <w>32</w>
-      <h>96</h>
+      <h>88</h>
     </coordinates>
     <panel_attributes>m2= 1
 m1= *
 </panel_attributes>
-    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;90.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
