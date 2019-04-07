@@ -369,7 +369,7 @@ m2= 0..*
     </coordinates>
     <panel_attributes>run_tracker
 --
-run_id: PK
+run_id: PK FK
 spatial_point: PK
 timestamp: PK
 </panel_attributes>
