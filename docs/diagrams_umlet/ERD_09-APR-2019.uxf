@@ -5,7 +5,7 @@
     <id>UMLClass</id>
     <coordinates>
       <x>700</x>
-      <y>410</y>
+      <y>380</y>
       <w>220</w>
       <h>480</h>
     </coordinates>
@@ -26,7 +26,7 @@ password
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>400</y>
+      <y>370</y>
       <w>200</w>
       <h>50</h>
     </coordinates>
@@ -40,7 +40,7 @@ arranged by &gt;
     <id>Relation</id>
     <coordinates>
       <x>520</x>
-      <y>810</y>
+      <y>780</y>
       <w>200</w>
       <h>50</h>
     </coordinates>
@@ -54,7 +54,7 @@ is attended by  &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>130</x>
-      <y>410</y>
+      <y>380</y>
       <w>110</w>
       <h>100</h>
     </coordinates>
@@ -71,7 +71,7 @@ spatial_point</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>230</x>
-      <y>410</y>
+      <y>380</y>
       <w>200</w>
       <h>50</h>
     </coordinates>
@@ -85,7 +85,7 @@ belongs to &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>110</x>
-      <y>810</y>
+      <y>780</y>
       <w>150</w>
       <h>120</h>
     </coordinates>
@@ -102,7 +102,7 @@ visited_timestamp</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>250</x>
-      <y>810</y>
+      <y>780</y>
       <w>190</w>
       <h>50</h>
     </coordinates>
@@ -116,7 +116,7 @@ belongs to &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>420</x>
-      <y>820</y>
+      <y>790</y>
       <w>110</w>
       <h>90</h>
     </coordinates>
@@ -133,21 +133,21 @@ user_id: FK</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>450</x>
-      <y>650</y>
-      <w>50</w>
+      <y>620</y>
+      <w>150</w>
       <h>190</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 1..*
-&lt; 
-&gt; </panel_attributes>
+&lt; has
+can be runned by &gt;</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;170.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
       <x>410</x>
-      <y>410</y>
+      <y>380</y>
       <w>120</w>
       <h>250</h>
     </coordinates>
@@ -165,7 +165,7 @@ duration
 speed
 description
 spatial_point
-status: FK 
+status 
 max_participants
 min_participants
 </panel_attributes>
@@ -175,7 +175,7 @@ min_participants
     <id>Relation</id>
     <coordinates>
       <x>170</x>
-      <y>500</y>
+      <y>470</y>
       <w>50</w>
       <h>330</h>
     </coordinates>
@@ -188,7 +188,7 @@ m2= 0..*
     <id>UMLClass</id>
     <coordinates>
       <x>420</x>
-      <y>30</y>
+      <y>0</y>
       <w>140</w>
       <h>260</h>
     </coordinates>
@@ -216,7 +216,7 @@ min_participants
     <id>Relation</id>
     <coordinates>
       <x>460</x>
-      <y>280</y>
+      <y>250</y>
       <w>120</w>
       <h>150</h>
     </coordinates>
@@ -230,7 +230,7 @@ is archive of &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>120</x>
-      <y>30</y>
+      <y>0</y>
       <w>140</w>
       <h>100</h>
     </coordinates>
@@ -247,7 +247,7 @@ spatial_point</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>250</x>
-      <y>50</y>
+      <y>20</y>
       <w>190</w>
       <h>50</h>
     </coordinates>
