@@ -4,10 +4,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>810</x>
-      <y>570</y>
+      <x>630</x>
+      <y>430</y>
       <w>220</w>
-      <h>480</h>
+      <h>410</h>
     </coordinates>
     <panel_attributes>bg=orange
 user
@@ -25,36 +25,38 @@ password
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>630</x>
-      <y>560</y>
-      <w>200</w>
-      <h>50</h>
+      <x>490</x>
+      <y>430</y>
+      <w>160</w>
+      <h>60</h>
     </coordinates>
-    <panel_attributes>m1= 0..*
-m2= 1
+    <panel_attributes>r1= 0..*
+r2= 1
+
 arranged by &gt;
 &lt; created by</panel_attributes>
-    <additional_attributes>10.0;20.0;180.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>630</x>
-      <y>970</y>
-      <w>200</w>
-      <h>50</h>
+      <x>490</x>
+      <y>780</y>
+      <w>160</w>
+      <h>60</h>
     </coordinates>
-    <panel_attributes>m1= 0..*
-m2= 0..*
+    <panel_attributes>r1= 0..*
+r2= 0..*
+
 is attended by  &gt;
 &lt; attending </panel_attributes>
-    <additional_attributes>10.0;20.0;180.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>240</x>
-      <y>570</y>
+      <x>130</x>
+      <y>430</y>
       <w>110</w>
       <h>100</h>
     </coordinates>
@@ -70,24 +72,25 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>340</x>
-      <y>570</y>
-      <w>200</w>
-      <h>50</h>
+      <x>230</x>
+      <y>430</y>
+      <w>170</w>
+      <h>60</h>
     </coordinates>
-    <panel_attributes>m1= 1
-m2= 2..*
+    <panel_attributes>r1= 1
+r2= 0..*
+
 belongs to &gt;
 &lt; contains</panel_attributes>
-    <additional_attributes>180.0;20.0;10.0;20.0</additional_attributes>
+    <additional_attributes>150.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>220</x>
-      <y>970</y>
-      <w>150</w>
-      <h>120</h>
+      <x>110</x>
+      <y>780</y>
+      <w>170</w>
+      <h>90</h>
     </coordinates>
     <panel_attributes>bg=orange
 checkpoint
@@ -101,22 +104,25 @@ visited_timestamp</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>360</x>
-      <y>970</y>
-      <w>190</w>
-      <h>50</h>
+      <x>270</x>
+      <y>780</y>
+      <w>140</w>
+      <h>90</h>
     </coordinates>
-    <panel_attributes>m1= 1
-m2= 2..*
+    <panel_attributes>r1= 1
+r2=0..*
+
 belongs to &gt;
-&lt; contains</panel_attributes>
-    <additional_attributes>170.0;20.0;10.0;20.0</additional_attributes>
+&lt; contains
+
+</panel_attributes>
+    <additional_attributes>120.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>530</x>
-      <y>980</y>
+      <x>390</x>
+      <y>780</y>
       <w>110</w>
       <h>90</h>
     </coordinates>
@@ -132,22 +138,22 @@ user_id: FK</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>560</x>
-      <y>810</y>
+      <x>420</x>
+      <y>670</y>
       <w>150</w>
-      <h>190</h>
+      <h>130</h>
     </coordinates>
     <panel_attributes>m1= 1
-m2= 1..*
+m2= 0..*
 &lt; has
 can be runned by &gt;</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;170.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>520</x>
-      <y>570</y>
+      <x>380</x>
+      <y>430</y>
       <w>120</w>
       <h>250</h>
     </coordinates>
@@ -174,21 +180,21 @@ min_participants
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>280</x>
-      <y>660</y>
+      <x>170</x>
+      <y>520</y>
       <w>50</w>
-      <h>330</h>
+      <h>280</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
 </panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;310.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;260.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>530</x>
-      <y>190</y>
+      <x>430</x>
+      <y>70</y>
       <w>140</w>
       <h>260</h>
     </coordinates>
@@ -216,22 +222,22 @@ min_participants
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>570</x>
-      <y>440</y>
+      <x>450</x>
+      <y>320</y>
       <w>120</w>
-      <h>150</h>
+      <h>130</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
 is archive of &gt;
 &lt; can archive</panel_attributes>
-    <additional_attributes>10.0;130.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>230</x>
-      <y>190</y>
+      <x>120</x>
+      <y>70</y>
       <w>140</w>
       <h>100</h>
     </coordinates>
@@ -248,22 +254,23 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>360</x>
-      <y>210</y>
-      <w>190</w>
-      <h>50</h>
+      <x>250</x>
+      <y>90</y>
+      <w>200</w>
+      <h>60</h>
     </coordinates>
-    <panel_attributes>m1= 1
-m2= 2..*
+    <panel_attributes>r1= 1
+r2= 0..*
+
 belongs to &gt;
 &lt; contains</panel_attributes>
-    <additional_attributes>170.0;20.0;10.0;20.0</additional_attributes>
+    <additional_attributes>180.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>850</x>
-      <y>200</y>
+      <x>670</x>
+      <y>80</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
