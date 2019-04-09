@@ -1,2 +1,2 @@
 ### ERD 
-![ERD](docs/diagrams_jpg/ERD.bmp "ERD")
+![ERD](docs/diagrams_bmp/ERD.bmp "ERD")
