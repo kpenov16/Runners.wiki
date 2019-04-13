@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>930</x>
+      <y>430</y>
+      <w>220</w>
+      <h>350</h>
+    </coordinates>
+    <panel_attributes>bg=orange
+user
+-
+id
+user_name
+email
+--
+password
+
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>730</x>
+      <y>430</y>
+      <w>220</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>r1= 0..*
+r2= 1
+
+arranged by &gt;
+&lt; created by</panel_attributes>
+    <additional_attributes>10.0;20.0;200.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>640</x>
+      <y>740</y>
+      <w>310</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>r1= 0..*
+r2= 0..*
+
+is attended by  &gt;
+&lt; attending </panel_attributes>
+    <additional_attributes>10.0;20.0;290.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>280</x>
+      <y>430</y>
+      <w>110</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>bg=green
+waypoint
+--
+index: PK
+route_id: FK
+--
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>380</x>
+      <y>430</y>
+      <w>170</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>r1= 1
+r2= 0..*
+
+belongs to &gt;
+&lt; contains</panel_attributes>
+    <additional_attributes>150.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>260</x>
+      <y>740</y>
+      <w>170</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>bg=orange
+checkpoint
+--
+run_id: PK FK
+waypoint_index: PK FK
+--
+visited_timestamp</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>420</x>
+      <y>740</y>
+      <w>140</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>r1= 1
+r2=0..*
+
+belongs to &gt;
+&lt; contains
+
+</panel_attributes>
+    <additional_attributes>120.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>540</x>
+      <y>740</y>
+      <w>110</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>bg=orange
+run
+--
+id: PK
+--
+route_id: FK 
+user_id: FK</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>570</x>
+      <y>630</y>
+      <w>90</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+used by &gt;
+&lt; for
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>530</x>
+      <y>430</y>
+      <w>210</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>bg=green
+route
+-
+id
+-
+creator_id : FK
+title
+start_time
+distance
+duration
+//speed
+description
+status 
+max_participants
+min_participants
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>320</x>
+      <y>520</y>
+      <w>120</w>
+      <h>240</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+achieved by &gt;
+&lt; for</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;220.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>580</x>
+      <y>100</y>
+      <w>140</w>
+      <h>230</h>
+    </coordinates>
+    <panel_attributes>bg=light_gray
+route_archive
+-
+id
+updated_timestamp
+-
+creator_id : FK
+title
+location
+start_time
+distance
+duration
+//speed
+description
+status 
+max_participants
+min_participants
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>680</x>
+      <y>320</y>
+      <w>120</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+is archive of &gt;
+&lt; can archive</panel_attributes>
+    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>270</x>
+      <y>100</y>
+      <w>140</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>bg=light_gray
+waypoint_archive
+--
+index: PK
+route_id: FK
+updated_timestamp
+--
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>400</x>
+      <y>120</y>
+      <w>200</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>r1= 1
+r2= 0..*
+
+belongs to &gt;
+&lt; contains</panel_attributes>
+    <additional_attributes>180.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>810</x>
+      <y>100</y>
+      <w>160</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>bg=yellow
+Green - implemented
+Orange - in progress
+Gray - not started</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>260</x>
+      <y>280</y>
+      <w>140</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>bg=light_gray
+location
+--
+route_id: FK
+--
+address
+city
+country
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>390</x>
+      <y>310</y>
+      <w>280</w>
+      <h>140</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..1
+location for  &gt;
+&lt; route can have </panel_attributes>
+    <additional_attributes>150.0;120.0;150.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>

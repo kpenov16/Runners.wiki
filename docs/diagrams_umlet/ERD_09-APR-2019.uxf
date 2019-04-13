@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<diagram program="umlet" version="14.3.0">
+<diagram program="umlet" version="14.2">
   <zoom_level>10</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>640</x>
-      <y>360</y>
+      <x>990</x>
+      <y>350</y>
       <w>220</w>
       <h>350</h>
     </coordinates>
@@ -25,9 +25,9 @@ password
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>500</x>
-      <y>360</y>
-      <w>160</w>
+      <x>790</x>
+      <y>350</y>
+      <w>220</w>
       <h>60</h>
     </coordinates>
     <panel_attributes>r1= 0..*
@@ -35,14 +35,14 @@ r2= 1
 
 arranged by &gt;
 &lt; created by</panel_attributes>
-    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;200.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>500</x>
-      <y>670</y>
-      <w>160</w>
+      <x>700</x>
+      <y>660</y>
+      <w>310</w>
       <h>60</h>
     </coordinates>
     <panel_attributes>r1= 0..*
@@ -50,13 +50,13 @@ r2= 0..*
 
 is attended by  &gt;
 &lt; attending </panel_attributes>
-    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;290.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>140</x>
-      <y>360</y>
+      <x>340</x>
+      <y>350</y>
       <w>110</w>
       <h>100</h>
     </coordinates>
@@ -72,8 +72,8 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>240</x>
-      <y>360</y>
+      <x>440</x>
+      <y>350</y>
       <w>170</w>
       <h>60</h>
     </coordinates>
@@ -87,8 +87,8 @@ belongs to &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>120</x>
-      <y>670</y>
+      <x>320</x>
+      <y>660</y>
       <w>170</w>
       <h>90</h>
     </coordinates>
@@ -104,8 +104,8 @@ visited_timestamp</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>280</x>
-      <y>670</y>
+      <x>480</x>
+      <y>660</y>
       <w>140</w>
       <h>90</h>
     </coordinates>
@@ -121,8 +121,8 @@ belongs to &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>400</x>
-      <y>670</y>
+      <x>600</x>
+      <y>660</y>
       <w>110</w>
       <h>90</h>
     </coordinates>
@@ -138,8 +138,8 @@ user_id: FK</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>430</x>
-      <y>560</y>
+      <x>630</x>
+      <y>550</y>
       <w>90</w>
       <h>130</h>
     </coordinates>
@@ -153,9 +153,9 @@ used by &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>390</x>
-      <y>360</y>
-      <w>120</w>
+      <x>590</x>
+      <y>350</y>
+      <w>210</w>
       <h>210</h>
     </coordinates>
     <panel_attributes>bg=green
@@ -165,7 +165,6 @@ id
 -
 creator_id : FK
 title
-location
 start_time
 distance
 duration
@@ -180,8 +179,8 @@ min_participants
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>180</x>
-      <y>450</y>
+      <x>380</x>
+      <y>440</y>
       <w>120</w>
       <h>240</h>
     </coordinates>
@@ -194,8 +193,8 @@ achieved by &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>440</x>
-      <y>30</y>
+      <x>640</x>
+      <y>20</y>
       <w>140</w>
       <h>230</h>
     </coordinates>
@@ -223,8 +222,8 @@ min_participants
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>460</x>
-      <y>250</y>
+      <x>740</x>
+      <y>240</y>
       <w>120</w>
       <h>130</h>
     </coordinates>
@@ -237,8 +236,8 @@ is archive of &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>130</x>
-      <y>30</y>
+      <x>330</x>
+      <y>20</y>
       <w>140</w>
       <h>100</h>
     </coordinates>
@@ -255,8 +254,8 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>260</x>
-      <y>50</y>
+      <x>460</x>
+      <y>40</y>
       <w>200</w>
       <h>60</h>
     </coordinates>
@@ -270,8 +269,8 @@ belongs to &gt;
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>670</x>
-      <y>30</y>
+      <x>870</x>
+      <y>20</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
