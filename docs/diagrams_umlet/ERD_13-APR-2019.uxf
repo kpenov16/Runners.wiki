@@ -193,7 +193,7 @@ achieved by &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>580</x>
+      <x>410</x>
       <y>100</y>
       <w>140</w>
       <h>230</h>
@@ -222,7 +222,7 @@ min_participants
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>680</x>
+      <x>530</x>
       <y>320</y>
       <w>120</w>
       <h>130</h>
@@ -236,7 +236,7 @@ is archive of &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>270</x>
+      <x>100</x>
       <y>100</y>
       <w>140</w>
       <h>100</h>
@@ -254,7 +254,7 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>400</x>
+      <x>230</x>
       <y>120</y>
       <w>200</w>
       <h>60</h>
@@ -269,8 +269,8 @@ belongs to &gt;
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>810</x>
-      <y>100</y>
+      <x>840</x>
+      <y>20</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -283,17 +283,18 @@ Gray - not started</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>260</x>
-      <y>280</y>
+      <x>700</x>
+      <y>110</y>
       <w>140</w>
-      <h>120</h>
+      <h>140</h>
     </coordinates>
     <panel_attributes>bg=light_gray
 location
 --
-route_id: FK
+id
 --
-address
+street
+street_nr
 city
 country
 spatial_point</panel_attributes>
@@ -302,15 +303,79 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>390</x>
-      <y>310</y>
-      <w>280</w>
-      <h>140</h>
+      <x>720</x>
+      <y>240</y>
+      <w>140</w>
+      <h>210</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..1
 location for  &gt;
 &lt; route can have </panel_attributes>
-    <additional_attributes>150.0;120.0;150.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;190.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>590</x>
+      <y>270</y>
+      <w>100</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>location_route
+--
+location_id
+route_id</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>680</x>
+      <y>280</y>
+      <w>70</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>50.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>830</x>
+      <y>170</y>
+      <w>300</w>
+      <h>280</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..1
+location for  &gt;
+&lt; user can have </panel_attributes>
+    <additional_attributes>180.0;260.0;180.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>870</x>
+      <y>270</y>
+      <w>100</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>location_user
+--
+location_id
+user_id</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>960</x>
+      <y>280</y>
+      <w>70</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=.</panel_attributes>
+    <additional_attributes>50.0;10.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
