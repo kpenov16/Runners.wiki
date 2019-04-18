@@ -5,7 +5,7 @@
     <id>UMLClass</id>
     <coordinates>
       <x>930</x>
-      <y>430</y>
+      <y>480</y>
       <w>220</w>
       <h>350</h>
     </coordinates>
@@ -26,7 +26,7 @@ password
     <id>Relation</id>
     <coordinates>
       <x>730</x>
-      <y>430</y>
+      <y>480</y>
       <w>220</w>
       <h>60</h>
     </coordinates>
@@ -41,7 +41,7 @@ arranged by &gt;
     <id>Relation</id>
     <coordinates>
       <x>640</x>
-      <y>740</y>
+      <y>790</y>
       <w>310</w>
       <h>60</h>
     </coordinates>
@@ -56,7 +56,7 @@ is attended by  &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>280</x>
-      <y>430</y>
+      <y>480</y>
       <w>110</w>
       <h>100</h>
     </coordinates>
@@ -73,7 +73,7 @@ spatial_point</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>380</x>
-      <y>430</y>
+      <y>480</y>
       <w>170</w>
       <h>60</h>
     </coordinates>
@@ -88,7 +88,7 @@ belongs to &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>260</x>
-      <y>740</y>
+      <y>790</y>
       <w>170</w>
       <h>90</h>
     </coordinates>
@@ -105,7 +105,7 @@ visited_timestamp</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>420</x>
-      <y>740</y>
+      <y>790</y>
       <w>140</w>
       <h>90</h>
     </coordinates>
@@ -122,7 +122,7 @@ belongs to &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>540</x>
-      <y>740</y>
+      <y>790</y>
       <w>110</w>
       <h>90</h>
     </coordinates>
@@ -139,7 +139,7 @@ user_id: FK</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>570</x>
-      <y>630</y>
+      <y>680</y>
       <w>90</w>
       <h>130</h>
     </coordinates>
@@ -154,7 +154,7 @@ used by &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>530</x>
-      <y>430</y>
+      <y>480</y>
       <w>210</w>
       <h>210</h>
     </coordinates>
@@ -180,7 +180,7 @@ min_participants
     <id>Relation</id>
     <coordinates>
       <x>320</x>
-      <y>520</y>
+      <y>570</y>
       <w>120</w>
       <h>240</h>
     </coordinates>
@@ -193,18 +193,18 @@ achieved by &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>410</x>
-      <y>100</y>
-      <w>140</w>
-      <h>230</h>
+      <x>390</x>
+      <y>50</y>
+      <w>160</w>
+      <h>330</h>
     </coordinates>
-    <panel_attributes>bg=light_gray
+    <panel_attributes>bg=green
 route_archive
 -
 id
 updated_timestamp
 -
-creator_id : FK
+creator_id
 title
 location
 start_time
@@ -215,6 +215,12 @@ description
 status 
 max_participants
 min_participants
+location_id
+location_street
+location_street_nr
+location_city
+location_country
+location_spatial_point
 
 </panel_attributes>
     <additional_attributes/>
@@ -223,7 +229,7 @@ min_participants
     <id>Relation</id>
     <coordinates>
       <x>530</x>
-      <y>320</y>
+      <y>370</y>
       <w>120</w>
       <h>130</h>
     </coordinates>
@@ -236,12 +242,12 @@ is archive of &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>100</x>
-      <y>100</y>
+      <x>650</x>
+      <y>40</y>
       <w>140</w>
       <h>100</h>
     </coordinates>
-    <panel_attributes>bg=light_gray
+    <panel_attributes>bg=green
 waypoint_archive
 --
 index: PK
@@ -254,23 +260,24 @@ spatial_point</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>230</x>
-      <y>120</y>
-      <w>200</w>
-      <h>60</h>
+      <x>540</x>
+      <y>60</y>
+      <w>130</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>r1= 1
 r2= 0..*
 
-belongs to &gt;
-&lt; contains</panel_attributes>
-    <additional_attributes>180.0;20.0;10.0;20.0</additional_attributes>
+contains &gt;
+&lt; belongs to 
+</panel_attributes>
+    <additional_attributes>10.0;20.0;110.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLNote</id>
     <coordinates>
       <x>840</x>
-      <y>20</y>
+      <y>70</y>
       <w>160</w>
       <h>60</h>
     </coordinates>
@@ -284,11 +291,11 @@ Gray - not started</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>700</x>
-      <y>110</y>
+      <y>160</y>
       <w>140</w>
       <h>140</h>
     </coordinates>
-    <panel_attributes>bg=light_gray
+    <panel_attributes>bg=green
 location
 --
 id
@@ -304,12 +311,12 @@ spatial_point</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>720</x>
-      <y>240</y>
+      <y>290</y>
       <w>140</w>
       <h>210</h>
     </coordinates>
     <panel_attributes>m1= 1
-m2= 0..1
+m2= 1
 location for  &gt;
 &lt; route can have </panel_attributes>
     <additional_attributes>10.0;190.0;10.0;10.0</additional_attributes>
@@ -317,12 +324,13 @@ location for  &gt;
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>590</x>
-      <y>270</y>
+      <x>600</x>
+      <y>320</y>
       <w>100</w>
       <h>70</h>
     </coordinates>
-    <panel_attributes>location_route
+    <panel_attributes>bg=green
+location_route
 --
 location_id
 route_id</panel_attributes>
@@ -331,24 +339,24 @@ route_id</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>680</x>
-      <y>280</y>
-      <w>70</w>
+      <x>690</x>
+      <y>330</y>
+      <w>60</w>
       <h>30</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
-    <additional_attributes>50.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>40.0;10.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>830</x>
-      <y>170</y>
+      <y>220</y>
       <w>300</w>
       <h>280</h>
     </coordinates>
     <panel_attributes>m1= 1
-m2= 0..1
+m2= 1
 location for  &gt;
 &lt; user can have </panel_attributes>
     <additional_attributes>180.0;260.0;180.0;10.0;10.0;10.0</additional_attributes>
@@ -357,11 +365,12 @@ location for  &gt;
     <id>UMLClass</id>
     <coordinates>
       <x>870</x>
-      <y>270</y>
+      <y>320</y>
       <w>100</w>
       <h>70</h>
     </coordinates>
-    <panel_attributes>location_user
+    <panel_attributes>bg=green
+location_user
 --
 location_id
 user_id</panel_attributes>
@@ -371,11 +380,26 @@ user_id</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>960</x>
-      <y>280</y>
+      <y>330</y>
       <w>70</w>
       <h>30</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>50.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1100</x>
+      <y>140</y>
+      <w>240</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>Bruger kan have en lokation
+(vi opretter altid en lokation 
+i lokation tabellen,
+selom bruger ikke har angivet den
+sådan at opdatering er nemmere.) </panel_attributes>
+    <additional_attributes/>
   </element>
 </diagram>
