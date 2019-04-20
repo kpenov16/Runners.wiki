@@ -9,7 +9,7 @@
       <w>220</w>
       <h>350</h>
     </coordinates>
-    <panel_attributes>bg=orange
+    <panel_attributes>bg=green
 user
 -
 id
@@ -92,7 +92,7 @@ belongs to &gt;
       <w>170</w>
       <h>90</h>
     </coordinates>
-    <panel_attributes>bg=orange
+    <panel_attributes>bg=yellow
 checkpoint
 --
 run_id: PK FK
@@ -126,7 +126,7 @@ belongs to &gt;
       <w>110</w>
       <h>90</h>
     </coordinates>
-    <panel_attributes>bg=orange
+    <panel_attributes>bg=yellow
 run
 --
 id: PK
