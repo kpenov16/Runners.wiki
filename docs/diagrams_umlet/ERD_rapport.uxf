@@ -45,7 +45,7 @@ arranged by &gt;
       <h>48</h>
     </coordinates>
     <panel_attributes>r1= 0..*
-r2= 0..*
+r2= 1
 
 is attended by  &gt;
 &lt; attending </panel_attributes>
