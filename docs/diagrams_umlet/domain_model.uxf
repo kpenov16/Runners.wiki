@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>9</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>342</x>
+      <y>288</y>
+      <w>90</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>user
+-
+user_name
+email
+password</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>108</x>
+      <y>288</y>
+      <w>117</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>route
+-
+title
+start_time
+distance
+duration
+description
+status
+max_participants
+min_participants</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>126</x>
+      <y>522</y>
+      <w>90</w>
+      <h>54</h>
+    </coordinates>
+    <panel_attributes>waypoint
+-
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>306</x>
+      <y>522</y>
+      <w>117</w>
+      <h>54</h>
+    </coordinates>
+    <panel_attributes>checkpoint
+-
+visited_timestamp</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>243</x>
+      <y>162</y>
+      <w>90</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>location
+-
+street
+street_nr
+city
+country
+spatial_point</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>216</x>
+      <y>297</y>
+      <w>144</w>
+      <h>54</h>
+    </coordinates>
+    <panel_attributes>r1= 0..*
+r2= 1
+
+arranged by &gt;
+</panel_attributes>
+    <additional_attributes>10.0;20.0;140.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>135</x>
+      <y>198</y>
+      <w>126</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>m1= 1..*
+m2= 1..*
+
+location for &gt;
+</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0;120.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>324</x>
+      <y>198</y>
+      <w>171</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>m1= 1..*
+m2= 1..*
+
+location for &gt;
+</panel_attributes>
+    <additional_attributes>90.0;100.0;90.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>153</x>
+      <y>423</y>
+      <w>90</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+contains &gt;
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>369</x>
+      <y>450</y>
+      <w>72</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+
+visits &gt;
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>333</x>
+      <y>432</y>
+      <w>90</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>run</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>369</x>
+      <y>351</y>
+      <w>90</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+
+attending &gt;
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>216</x>
+      <y>396</y>
+      <w>135</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>r1= 1
+r2= 0..*
+
+</panel_attributes>
+    <additional_attributes>10.0;20.0;60.0;20.0;60.0;50.0;130.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>207</x>
+      <y>540</y>
+      <w>117</w>
+      <h>45</h>
+    </coordinates>
+    <panel_attributes>m1= 1
+m2= 0..*
+
+</panel_attributes>
+    <additional_attributes>10.0;20.0;110.0;20.0</additional_attributes>
+  </element>
+</diagram>
