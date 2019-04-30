@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<diagram program="umlet" version="14.3.0">
+<diagram program="umlet" version="14.2">
   <zoom_level>10</zoom_level>
   <element>
     <id>UMLClass</id>
@@ -302,21 +302,21 @@ location for  &gt;
     <id>Relation</id>
     <coordinates>
       <x>1010</x>
-      <y>360</y>
+      <y>320</y>
       <w>120</w>
-      <h>130</h>
+      <h>170</h>
     </coordinates>
-    <panel_attributes>m1= 1..*
-m2= 1
+    <panel_attributes>m1= 1
+m2= 1..*
 location for  &gt;
 &lt; user have</panel_attributes>
-    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;150.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
       <x>970</x>
-      <y>220</y>
+      <y>180</y>
       <w>100</w>
       <h>150</h>
     </coordinates>
