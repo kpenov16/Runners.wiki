@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<diagram program="umlet" version="14.3.0">
-  <zoom_level>9</zoom_level>
+<diagram program="umlet" version="14.2">
+  <zoom_level>14</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>783</x>
-      <y>603</y>
-      <w>90</w>
-      <h>144</h>
+      <x>322</x>
+      <y>322</y>
+      <w>140</w>
+      <h>224</h>
     </coordinates>
     <panel_attributes>user
 -
@@ -19,10 +19,10 @@ password</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>999</x>
-      <y>603</y>
-      <w>135</w>
-      <h>153</h>
+      <x>784</x>
+      <y>322</y>
+      <w>210</w>
+      <h>238</h>
     </coordinates>
     <panel_attributes>route
 -
@@ -40,10 +40,10 @@ min participants</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1017</x>
-      <y>828</y>
-      <w>90</w>
-      <h>54</h>
+      <x>812</x>
+      <y>672</y>
+      <w>140</w>
+      <h>84</h>
     </coordinates>
     <panel_attributes>waypoint
 -
@@ -54,10 +54,10 @@ latitude</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>783</x>
-      <y>828</y>
-      <w>99</w>
-      <h>54</h>
+      <x>448</x>
+      <y>672</y>
+      <w>154</w>
+      <h>84</h>
     </coordinates>
     <panel_attributes>checkpoint
 -
@@ -67,38 +67,38 @@ visited time</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>864</x>
-      <y>612</y>
-      <w>153</w>
-      <h>45</h>
+      <x>448</x>
+      <y>336</y>
+      <w>364</w>
+      <h>70</h>
     </coordinates>
     <panel_attributes>r1= 0..*
 r2= 1
 arrange
 </panel_attributes>
-    <additional_attributes>150.0;20.0;10.0;20.0</additional_attributes>
+    <additional_attributes>240.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>810</x>
-      <y>540</y>
-      <w>99</w>
-      <h>81</h>
+      <x>350</x>
+      <y>224</y>
+      <w>294</w>
+      <h>126</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 1..*
 
 </panel_attributes>
-    <additional_attributes>10.0;70.0;10.0;10.0;90.0;10.0</additional_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0;190.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1044</x>
-      <y>747</y>
-      <w>72</w>
-      <h>99</h>
+      <x>854</x>
+      <y>546</y>
+      <w>112</w>
+      <h>154</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
@@ -110,23 +110,23 @@ contains
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>864</x>
-      <y>702</y>
-      <w>153</w>
-      <h>36</h>
+      <x>448</x>
+      <y>476</y>
+      <w>364</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>r1= 0..*
 r2= 0..*
 runs</panel_attributes>
-    <additional_attributes>150.0;20.0;10.0;20.0</additional_attributes>
+    <additional_attributes>240.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>873</x>
-      <y>837</y>
-      <w>162</w>
-      <h>45</h>
+      <x>588</x>
+      <y>686</y>
+      <w>252</w>
+      <h>70</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
@@ -137,25 +137,25 @@ m2= 0..*
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>810</x>
-      <y>738</y>
-      <w>54</w>
-      <h>108</h>
+      <x>364</x>
+      <y>532</y>
+      <w>182</w>
+      <h>168</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
 
 visits 
 </panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+    <additional_attributes>10.0;10.0;100.0;100.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>972</x>
-      <y>540</y>
-      <w>108</w>
-      <h>81</h>
+      <x>742</x>
+      <y>224</y>
+      <w>154</w>
+      <h>126</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 1
@@ -165,10 +165,10 @@ m2= 1
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>891</x>
-      <y>477</y>
-      <w>90</w>
-      <h>117</h>
+      <x>616</x>
+      <y>126</y>
+      <w>140</w>
+      <h>182</h>
     </coordinates>
     <panel_attributes>location
 -
@@ -178,6 +178,18 @@ city
 country
 longitude
 latitude</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>364</x>
+      <y>154</y>
+      <w>238</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>en del af domain model
+</panel_attributes>
     <additional_attributes/>
   </element>
 </diagram>
