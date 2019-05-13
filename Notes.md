@@ -47,6 +47,6 @@ https://javacodehouse.com/blog/mockito-tutorial/
 - https://dev.to/keysh/spring-security-with-jwt-3j76
 ```javascript
 localStorage.setItem("lastname", "Smith");
-document.getElementById("result").innerHTML = localStorage.getItem("lastname");
+localStorage.getItem("lastname");
 ```
 
