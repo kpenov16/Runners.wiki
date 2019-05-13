@@ -38,3 +38,15 @@ https://javacodehouse.com/blog/mockito-tutorial/
 	"creatorId":"1233"
 }
 ```
+
+
+### Login
+- jbcrypt
+- jwt
+- sætter man i header
+- https://dev.to/keysh/spring-security-with-jwt-3j76
+```javascript
+localStorage.setItem("lastname", "Smith");
+document.getElementById("result").innerHTML = localStorage.getItem("lastname");
+```
+
