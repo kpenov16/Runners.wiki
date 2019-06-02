@@ -50,3 +50,4 @@ localStorage.setItem("lastname", "Smith");
 localStorage.getItem("lastname");
 ```
 
+https://spring.io/guides/tutorials/spring-security-and-angular-js/
