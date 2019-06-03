@@ -51,3 +51,4 @@ localStorage.getItem("lastname");
 ```
 
 https://spring.io/guides/tutorials/spring-security-and-angular-js/
+https://stackoverflow.com/questions/50526321/how-to-secure-angular-spring-application
