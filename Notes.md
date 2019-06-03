@@ -52,3 +52,10 @@ localStorage.getItem("lastname");
 
 https://spring.io/guides/tutorials/spring-security-and-angular-js/
 https://stackoverflow.com/questions/50526321/how-to-secure-angular-spring-application
+
+#### Insecure login
+- make InSecureAuthService
+- send not encrypted password and username
+- check for that in repository
+- return id
+- send id to sessionStorage
