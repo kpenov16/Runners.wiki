@@ -55,7 +55,7 @@ https://stackoverflow.com/questions/50526321/how-to-secure-angular-spring-applic
 
 #### Insecure login
 - make InSecureAuthService
-- send not encrypted password and username
+- send not encrypted password and username (alternativ. encrypt and send like a parameter, not path)
 - check for that in repository
 - return id
 - send id to sessionStorage
