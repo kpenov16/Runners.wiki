@@ -59,3 +59,7 @@ https://stackoverflow.com/questions/50526321/how-to-secure-angular-spring-applic
 - check for that in repository
 - return id
 - send id to sessionStorage
+
+
+### Raspberrypi
+- https://aticleworld.com/http-get-and-post-methods-example-in-c/
