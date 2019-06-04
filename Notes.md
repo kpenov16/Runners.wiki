@@ -52,6 +52,7 @@ localStorage.getItem("lastname");
 
 https://spring.io/guides/tutorials/spring-security-and-angular-js/
 https://stackoverflow.com/questions/50526321/how-to-secure-angular-spring-application
+https://stackabuse.com/password-encoding-with-spring-security/
 
 #### Insecure login
 - make InSecureAuthService
