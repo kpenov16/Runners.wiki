@@ -63,3 +63,6 @@ https://stackoverflow.com/questions/50526321/how-to-secure-angular-spring-applic
 
 ### Raspberrypi
 - https://aticleworld.com/http-get-and-post-methods-example-in-c/
+
+### Spring
+https://spring.io/guides/tutorials/rest/
