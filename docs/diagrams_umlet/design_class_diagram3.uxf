@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>12</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>636</x>
+      <y>552</y>
+      <w>120</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>Location&lt;C&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>300</x>
+      <y>912</y>
+      <w>684</w>
+      <h>228</h>
+    </coordinates>
+    <panel_attributes>repositories</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>312</x>
+      <y>396</y>
+      <w>240</w>
+      <h>84</h>
+    </coordinates>
+    <panel_attributes>Locational&lt;I&gt;
+--
++getId():String
++getLocations():List&lt;Location&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>408</x>
+      <y>468</y>
+      <w>36</w>
+      <h>168</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;120.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>624</x>
+      <y>732</y>
+      <w>132</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>Checkpoint&lt;C&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>360</x>
+      <y>732</y>
+      <w>120</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>WayPoint&lt;C&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>468</x>
+      <y>720</y>
+      <w>180</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+waypoint</panel_attributes>
+    <additional_attributes>10.0;20.0;130.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>360</x>
+      <y>612</y>
+      <w>120</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>Route&lt;C&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>444</x>
+      <y>540</y>
+      <w>216</w>
+      <h>96</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+location</panel_attributes>
+    <additional_attributes>160.0;20.0;10.0;20.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>408</x>
+      <y>636</y>
+      <w>108</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1
+waypoints</panel_attributes>
+    <additional_attributes>10.0;80.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>624</x>
+      <y>612</y>
+      <w>132</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>Run&lt;C&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>672</x>
+      <y>636</y>
+      <w>120</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+m1=*
+m2=1
+checkpoints</panel_attributes>
+    <additional_attributes>10.0;80.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>468</x>
+      <y>600</y>
+      <w>180</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+route</panel_attributes>
+    <additional_attributes>10.0;20.0;130.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>612</x>
+      <y>408</y>
+      <w>132</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>User&lt;C&gt;</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>540</x>
+      <y>408</y>
+      <w>96</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;60.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>672</x>
+      <y>432</y>
+      <w>96</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+locations
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>840</x>
+      <y>360</y>
+      <w>708</w>
+      <h>504</h>
+    </coordinates>
+    <panel_attributes>usecases</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>756</x>
+      <y>960</y>
+      <w>204</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>UserRepositoryImpl&lt;C&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>900</x>
+      <y>660</y>
+      <w>564</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>RunRepository&lt;I&gt;
+--
++createRun(run:Run,participantId:String)
++getRunWithAllCheckpoints(runId:String):Run
++getRunWithLastCheckpoints(runId:String):Run
++deleteRun(runId:String)
++addCheckpointIfValid(runId:String,curX:double,curY:double,precision:int)
++getMissingWaypoints(runId:String):List&lt;WayPoint&gt; 
+{innerclass
+MaxParticipansReachedException&lt;C&gt;
+innerclass}</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1152</x>
+      <y>444</y>
+      <w>372</w>
+      <h>204</h>
+    </coordinates>
+    <panel_attributes>RouteRepository&lt;I&gt;
+-
++createRoute(route:Route, creatorId:String)
++getRoute(routeId:String):Route
++getRoutes(creatorId:String):List&lt;Route&gt; 
++updateRoute(updatedRoute:Route)
++deleteRoute(routeId:String)
++getMostPopular(top:int,since:Date):List&lt;Route&gt;
++getRouteList(count:int,since:Date):List&lt;Route&gt;
+{innerclass
+RouteIdDuplicationException&lt;C&gt;
+innerclass}</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>780</x>
+      <y>552</y>
+      <w>84</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;50.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>300</x>
+      <y>360</y>
+      <w>492</w>
+      <h>420</h>
+    </coordinates>
+    <panel_attributes>entities</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>876</x>
+      <y>852</y>
+      <w>36</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>864</x>
+      <y>444</y>
+      <w>264</w>
+      <h>156</h>
+    </coordinates>
+    <panel_attributes>UserRepository&lt;I&gt;
+--
++createUser(user:User)
++getUser(userName:String):User
++getUserById(userId:String):User
++deleteUser(userId:String)
++updateUser(updatedUser:User)
+{innerclass
+UserRepositoryException&lt;C&gt;
+innerclass}</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>528</x>
+      <y>960</y>
+      <w>204</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>RouteRepositoryImpl&lt;C&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>312</x>
+      <y>960</y>
+      <w>192</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>RunRepositoryImpl&lt;C&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1296</x>
+      <y>396</y>
+      <w>204</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>XRunUsecaseImpl&lt;C&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>876</x>
+      <y>396</y>
+      <w>204</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>XRouteUsecaseImpl&lt;C&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1092</x>
+      <y>396</y>
+      <w>192</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>XUserUsecaseImpl&lt;C&gt;
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>384</x>
+      <y>1032</y>
+      <w>564</w>
+      <h>84</h>
+    </coordinates>
+    <panel_attributes>/BaseRunnersRepository&lt;A&gt;/
+--
+#executeCreateLocation(locational:Locational,pstmt:PreparedStatement)
+#executeUpdateLocation(locational:Locational,pstmt:PreparedStatement)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>600</x>
+      <y>984</y>
+      <w>36</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>852</x>
+      <y>984</y>
+      <w>36</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;40.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>612</x>
+      <y>768</y>
+      <w>36</w>
+      <h>192</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;140.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1032</x>
+      <y>1020</y>
+      <w>132</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>package-class
+diagram
+--
+&lt;A&gt; abstract
+&lt;C&gt; class
+&lt;I&gt; interface</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>420</x>
+      <y>432</y>
+      <w>264</w>
+      <h>204</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+routes
+m1=*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;150.0;10.0;80.0;190.0;80.0;190.0;10.0</additional_attributes>
+  </element>
+</diagram>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<diagram program="umlet" version="14.2">
+<diagram program="umlet" version="14.3.0">
   <zoom_level>14</zoom_level>
   <element>
     <id>UMLClass</id>
@@ -43,10 +43,11 @@ min participants</panel_attributes>
       <x>812</x>
       <y>672</y>
       <w>140</w>
-      <h>84</h>
+      <h>112</h>
     </coordinates>
     <panel_attributes>waypoint
 -
+index
 longitude
 latitude</panel_attributes>
     <additional_attributes/>
@@ -54,13 +55,14 @@ latitude</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>448</x>
+      <x>322</x>
       <y>672</y>
       <w>154</w>
       <h>84</h>
     </coordinates>
     <panel_attributes>checkpoint
 -
+waypoint_index
 visited time</panel_attributes>
     <additional_attributes/>
   </element>
@@ -123,23 +125,23 @@ runs</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>588</x>
+      <x>462</x>
       <y>686</y>
-      <w>252</w>
+      <w>378</w>
       <h>70</h>
     </coordinates>
     <panel_attributes>m1= 1
 m2= 0..*
  for
 </panel_attributes>
-    <additional_attributes>160.0;20.0;10.0;20.0</additional_attributes>
+    <additional_attributes>250.0;20.0;10.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>364</x>
       <y>532</y>
-      <w>182</w>
+      <w>84</w>
       <h>168</h>
     </coordinates>
     <panel_attributes>m1= 1
@@ -147,14 +149,14 @@ m2= 0..*
 
 visits 
 </panel_attributes>
-    <additional_attributes>10.0;10.0;100.0;100.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>742</x>
       <y>224</y>
-      <w>154</w>
+      <w>168</w>
       <h>126</h>
     </coordinates>
     <panel_attributes>m1= 1
@@ -178,18 +180,6 @@ city
 country
 longitude
 latitude</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <id>UMLNote</id>
-    <coordinates>
-      <x>364</x>
-      <y>154</y>
-      <w>238</w>
-      <h>56</h>
-    </coordinates>
-    <panel_attributes>en del af domain model
-</panel_attributes>
     <additional_attributes/>
   </element>
 </diagram>
