@@ -5,7 +5,7 @@
     <id>UMLClass</id>
     <coordinates>
       <x>486</x>
-      <y>234</y>
+      <y>279</y>
       <w>189</w>
       <h>81</h>
     </coordinates>
@@ -98,9 +98,9 @@ Locational
     <id>UMLClass</id>
     <coordinates>
       <x>855</x>
-      <y>234</y>
+      <y>279</y>
       <w>207</w>
-      <h>144</h>
+      <h>99</h>
     </coordinates>
     <panel_attributes>User
 --
@@ -135,7 +135,7 @@ Locational
     <id>Relation</id>
     <coordinates>
       <x>666</x>
-      <y>261</y>
+      <y>306</y>
       <w>207</w>
       <h>27</h>
     </coordinates>
@@ -146,27 +146,27 @@ Locational
     <id>Relation</id>
     <coordinates>
       <x>540</x>
-      <y>306</y>
+      <y>351</y>
       <w>27</w>
-      <h>189</h>
+      <h>144</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;.</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;190.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;140.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>603</x>
-      <y>333</y>
+      <y>360</y>
       <w>270</w>
-      <h>162</h>
+      <h>135</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=*
 m2=1
 routes
 fontsize=16</panel_attributes>
-    <additional_attributes>10.0;160.0;10.0;10.0;280.0;10.0</additional_attributes>
+    <additional_attributes>10.0;130.0;10.0;10.0;280.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
