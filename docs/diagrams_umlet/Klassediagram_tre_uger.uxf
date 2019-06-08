@@ -4,8 +4,8 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>486</x>
-      <y>279</y>
+      <x>342</x>
+      <y>252</y>
       <w>189</w>
       <h>81</h>
     </coordinates>
@@ -20,8 +20,8 @@ Locational
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>855</x>
-      <y>765</y>
+      <x>711</x>
+      <y>756</y>
       <w>207</w>
       <h>63</h>
     </coordinates>
@@ -36,8 +36,8 @@ Locational
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>486</x>
-      <y>756</y>
+      <x>342</x>
+      <y>747</y>
       <w>207</w>
       <h>81</h>
     </coordinates>
@@ -53,8 +53,8 @@ Locational
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>486</x>
-      <y>477</y>
+      <x>342</x>
+      <y>450</y>
       <w>207</w>
       <h>189</h>
     </coordinates>
@@ -76,8 +76,8 @@ Locational
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>855</x>
-      <y>450</y>
+      <x>711</x>
+      <y>423</y>
       <w>207</w>
       <h>153</h>
     </coordinates>
@@ -97,8 +97,8 @@ Locational
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>855</x>
-      <y>279</y>
+      <x>711</x>
+      <y>252</y>
       <w>207</w>
       <h>99</h>
     </coordinates>
@@ -117,14 +117,16 @@ Locational
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>855</x>
-      <y>630</y>
+      <x>711</x>
+      <y>603</y>
       <w>207</w>
-      <h>54</h>
+      <h>81</h>
     </coordinates>
     <panel_attributes>Run
 --
 -id: String
+-start_time: Date
+-finish_time: Date
 //-route: Route
 //-checkpoints: List&lt;Checkpoint&gt;
 
@@ -134,8 +136,8 @@ Locational
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>666</x>
-      <y>306</y>
+      <x>522</x>
+      <y>279</y>
       <w>207</w>
       <h>27</h>
     </coordinates>
@@ -145,8 +147,8 @@ Locational
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>540</x>
-      <y>351</y>
+      <x>396</x>
+      <y>324</y>
       <w>27</w>
       <h>144</h>
     </coordinates>
@@ -156,8 +158,8 @@ Locational
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>603</x>
-      <y>360</y>
+      <x>459</x>
+      <y>333</y>
       <w>270</w>
       <h>135</h>
     </coordinates>
@@ -171,8 +173,8 @@ fontsize=16</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>945</x>
-      <y>369</y>
+      <x>801</x>
+      <y>342</y>
       <w>81</w>
       <h>99</h>
     </coordinates>
@@ -186,8 +188,8 @@ fontsize=16</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>684</x>
-      <y>495</y>
+      <x>540</x>
+      <y>468</y>
       <w>189</w>
       <h>36</h>
     </coordinates>
@@ -199,8 +201,8 @@ fontsize=16</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>684</x>
-      <y>630</y>
+      <x>540</x>
+      <y>603</y>
       <w>189</w>
       <h>45</h>
     </coordinates>
@@ -213,44 +215,44 @@ fontsize=16
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>945</x>
+      <x>801</x>
       <y>675</y>
       <w>99</w>
-      <h>108</h>
+      <h>99</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=*
 m2=1
 checkpoints
 fontsize=16</panel_attributes>
-    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;90.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>684</x>
-      <y>783</y>
+      <x>540</x>
+      <y>774</y>
       <w>189</w>
       <h>36</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 waypoint
 fontsize=16</panel_attributes>
-    <additional_attributes>10.0;20.0;110.0;20.0;190.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;190.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>576</x>
-      <y>657</y>
+      <x>432</x>
+      <y>630</y>
       <w>90</w>
-      <h>117</h>
+      <h>135</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=*
 m2=1
 waypoints
 fontsize=16</panel_attributes>
-    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;130.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
